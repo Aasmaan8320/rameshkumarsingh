@@ -218,6 +218,59 @@ p { margin: 0 0 1em; }
   .comm-photos { grid-template-columns: minmax(0, 1fr); }
 }
 
+/* ---------- Recognition ---------- */
+.letter { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.4fr); gap: 24px 48px; align-items: center; margin-bottom: 56px; }
+.letter h3 { margin-bottom: 10px; }
+.letter p { color: var(--muted); }
+.letter q { color: var(--ink); font-weight: 600; }
+.letter .cap { font-size: 14px; margin: 0; }
+.letter figure { margin: 0; }
+.letter img, .cert img { width: 100%; border: 1px solid var(--rule); border-radius: 6px; background: #fff; box-shadow: 0 6px 20px rgba(14, 42, 71, .08); }
+.sub-h { margin: 0 0 20px; }
+.certs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-bottom: 56px; align-items: start; }
+.cert { margin: 0; }
+.cert img { aspect-ratio: 4 / 3; object-fit: contain; padding: 6px; }
+.cert figcaption { margin-top: 12px; font-size: 15px; color: var(--muted); line-height: 1.5; }
+.cert figcaption b { display: block; color: var(--ink); font-size: 16px; margin-bottom: 2px; }
+.refs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.ref { margin: 0; padding: 26px 28px; background: var(--tint); border-left: 3px solid var(--red); border-radius: 0 8px 8px 0; }
+.ref > p:first-child { font-family: var(--serif); font-size: 21px; line-height: 1.4; color: var(--ink); margin-bottom: 14px; }
+.ref-more { color: var(--muted); font-size: 15px; }
+.ref footer { font-size: 14px; font-weight: 600; color: var(--ink); }
+@media (max-width: 860px) { .letter, .refs { grid-template-columns: minmax(0, 1fr); } .certs { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .certs { grid-template-columns: minmax(0, 1fr); } }
+
+/* ---------- IB marking evidence ---------- */
+.evidence { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 24px 48px; align-items: center; margin-bottom: 52px; }
+.evidence figure { margin: 0; }
+.evidence img { width: 100%; border-radius: 8px; border: 1px solid rgba(255,255,255,.18); }
+.evidence h3 { margin-bottom: 10px; }
+.evidence p { color: var(--navy-muted); }
+.evidence .cap { font-size: 14px; margin: 0; }
+.refs blockquote footer { background: none; border: 0; padding: 0; display: block; color: var(--muted); font-size: 14.5px; }
+@media (max-width: 860px) { .evidence { grid-template-columns: minmax(0, 1fr); } }
+
+/* ---------- New directions ---------- */
+.nd-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; align-items: stretch; }
+.nd-list { list-style: none; padding: 0 !important; margin: 0; }
+.nd-list li { padding: 12px 0; border-top: 1px solid var(--rule); margin: 0 !important; }
+.nd-list li:first-child { border-top: 0; padding-top: 0; }
+.nd-list b { display: block; color: var(--ink); font-weight: 600; }
+.nd-list span { font-size: 14.5px; color: var(--muted); }
+.nd-note { margin: 16px 0 0; padding-top: 14px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 15px; }
+.course { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px 48px; margin-top: 20px; padding: 32px; border-radius: 8px; background: var(--navy); color: var(--navy-ink); }
+.course h3 { color: #fff; font-size: 24px; margin-bottom: 10px; }
+.course p { color: var(--navy-muted); margin: 0; }
+.course .course-tag { display: inline-block; font-size: 13px; font-weight: 600; color: #fff; background: var(--red); padding: 3px 10px; border-radius: 999px; margin-bottom: 12px; }
+.comp-list { list-style: none; padding: 0; margin: 0; }
+.comp-list li { padding: 12px 0; border-top: 1px solid rgba(255,255,255,.18); }
+.comp-list li:first-child { border-top: 0; padding-top: 0; }
+.comp-list b { display: block; color: #fff; font-weight: 600; }
+.comp-list span { font-size: 14.5px; color: var(--navy-muted); }
+@media (max-width: 860px) { .nd-grid, .course { grid-template-columns: minmax(0, 1fr); } .course { padding: 24px; } }
+
+.more li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+
 /* ---------- Connections ---------- */
 .links { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
 .link-card { border: 1px solid var(--rule); border-radius: 8px; padding: 24px; background: var(--bg); }

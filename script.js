@@ -5,16 +5,17 @@
     [2013, "First classroom"],
     [2014, "International school"],
     [2016, "IB examiner"],
-    [2018, "Online, UK & Europe"],
+    [2018, "Online tutoring"],
     [2019, "Move to Vietnam"],
     [2021, "AA HL examiner"],
     [2023, "Cambridge examiner"],
     [2024, "Maths Club founded"],
-    [2025, "M.Ed"]
+    [2025, "M.Ed"],
+    [2026, "AI & finance"]
   ];
 
   const box = document.getElementById("curve");
-  const first = 2012.4, last = 2026;
+  const first = 2012.4, last = 2026.6;
   let drawn = false;
 
   const drawCurve = () => {
